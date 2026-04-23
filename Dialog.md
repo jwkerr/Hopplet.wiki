@@ -1,7 +1,5 @@
 The best way to interact with Hopplet's functionality is via the built-in dialog interface.
-
 ***
-
 With no item in your main hand, sneak and right-click a hopper or hopper minecart as though you were going to open it to view its contents. If you have permission to edit this hopper, an interface will open that looks like this.
 ![Hopplet filter dialog](https://github.com/user-attachments/assets/2eec26ef-1143-48ea-8ce9-268a1c084f73)
 
