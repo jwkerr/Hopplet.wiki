@@ -9,6 +9,10 @@
 | `enchantment` | `ench`, `enchant` | [`enchantment`](https://jd.papermc.io/paper/26.1.2/org/bukkit/enchantments/Enchantment.html) | Filters by a specified enchantment and level constraint. | `ench("sharpness >= 4", fire_aspect)` |
 | `is_edible` | `edible`, `is_food`, `food` | | Filters by whether an item is edible. | `edible()` |
 | `is_enchanted` | `enchanted` | | Filters by whether an item has any enchantments. | `enchanted()` |
+| `is_fuel` | `fuel` | | Filters by whether an item can be used as fuel in a furnace. | `fuel()` |
+| `is_repairable` | `repairable` | | Filters by whether an item can be repaired in an anvil. | `repairable()` |
+| `is_stackable` | `stackable`, `can_stack` | | Filters by whether an item's type can be stacked. | `stackable()` |
+| `item_durability` | `durability` | `int`, `string` | Filters by an item's remaining durability as a percentage. | `durability(max, undamaged)`, `durability(>=90)` |
 | `material_contains` | `type_contains` | `string` | Filters for if an item's type contains one of the specified strings. | `type_contains(stone)` |
 | `material_ends_with` | `type_ends_with` | `string` | Filters for if an item's type ends with one of the specified strings. | `ends_with(e)` |
 | `material` | `type` | [`material](https://jd.papermc.io/paper/26.1.2/org/bukkit/Material.html) | Filters for if an item's type matches one of the specified strings exactly. | `type(cobblestone, mossy_cobblestone)` |
