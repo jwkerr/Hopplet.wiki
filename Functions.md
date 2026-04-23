@@ -7,6 +7,7 @@
 | `display_name` | `name` | `string` | Filters for if a display name matches one of the specified strings exactly. | `name("Super Secret Access Key")` |
 | `display_name_starts_with` | `name_starts_with` | `string` | Filters for if a display name starts with one of the specified strings. | `name_starts_with(mossy, diamond)` |
 | `enchantment` | `ench`, `enchant` | [`enchantment`](https://jd.papermc.io/paper/26.1.2/org/bukkit/enchantments/Enchantment.html) | Filters by a specified enchantment and level constraint. | `ench("sharpness >= 4", fire_aspect)` |
+| `is_edible` | `edible`, `is_food`, `food` | | Filters by whether an item is edible. | `edible()` |
 | `is_enchanted` | `enchanted` | | Filters by whether an item has any enchantments. | `enchanted()` |
 | `material_contains` | `type_contains` | `string` | Filters for if an item's type contains one of the specified strings. | `type_contains(stone)` |
 | `material_ends_with` | `type_ends_with` | `string` | Filters for if an item's type ends with one of the specified strings. | `ends_with(e)` |
