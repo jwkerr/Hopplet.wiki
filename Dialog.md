@@ -16,3 +16,5 @@ We were missing a `"` after `Fruitloopins`. That's an easy enough fix. Lets fix 
 
 Perfect, it compiles now. Lets press "Confirm" and try throwing a book in.
 ![Hopper UI](https://github.com/user-attachments/assets/fbe56be5-20f1-4c1e-9237-c88af1716e22)
+
+If you need help writing or designing a filter, don't hesitate to join the Discord posted in the dialog interface and ask.
