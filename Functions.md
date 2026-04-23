@@ -1,7 +1,7 @@
 | Name | Aliases | Argument Type(s) | Description | Example(s) |
 | - | - | - | - | - |
 | `book_author` | `author` | `username` | Filters by a written book's listed author. | `author(Fruitloopins)` |
-| `book_generation` | `generation` | [`generation`](https://jd.papermc.io/paper/26.1.2/org/bukkit/inventory/meta/BookMeta.Generation.html) | Filters by a book's listed "generation". | `generation(copy_of_a_copy)` |
+| `book_generation` | `generation` | [`generation`](https://jd.papermc.io/paper/26.1.2/org/bukkit/inventory/meta/BookMeta.Generation.html) | Filters by a book's listed "generation". | `generation(copy_of_copy)` |
 | `display_name_contains` | `name_contains` | `string` | Filters for if a display name contains one of the specified strings. | `name_contains(stone, moss)` |
 | `display_name_ends_with` | `name_ends_with` | `string` | Filters for if a display name ends with one of the specified strings. | `name_ends_with(map)` |
 | `display_name` | `name` | `string` | Filters for if a display name matches one of the specified strings exactly. | `name("Super Secret Access Key")` |
