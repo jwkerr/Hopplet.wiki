@@ -1,5 +1,5 @@
 Anvils can not be used to create filters. Hopplet has made the choice to maintain a distinction between hoppers named in vanilla, and those named through Hopplet.
-
+***
 This allows for logic behind what is and isn't a filter to be clearer. Hopplet does not own the name of hoppers, and as such a player should be able to name their hopper whatever they like without even knowing what Hopplet is.
 
 You can change the "magic style" that distinguishes Hopplet filter names from a normal hopper using the `filter.magic_style` setting. It uses the [MiniMessage](https://docs.papermc.io/adventure/minimessage/format/) format, and is set to `<gold>` by default. If you do not want a visible distinction between normal hoppers and Hopplet hoppers, you can use a styling tag that does not visibly change the format.
