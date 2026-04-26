@@ -12,12 +12,15 @@
 | `is_fuel` | `fuel` | | Filters by whether an item can be used as fuel in a furnace. | `fuel()` |
 | `is_repairable` | `repairable` | | Filters by whether an item can be repaired in an anvil. | `repairable()` |
 | `is_stackable` | `stackable`, `can_stack` | | Filters by whether an item's type can be stacked. | `stackable()` |
+| `is_unbreakable` | `unbreakable` | | Filters by whether an item is unbreakable. | `unbreakable()` |
 | `item_durability` | `durability` | `int`, `string` | Filters by an item's remaining durability as a percentage. | `durability(max, undamaged)`, `durability(>=90)` |
+| `item_rarity` | `rarity` | [`item rarity`](https://jd.papermc.io/paper/26.1.2/org/bukkit/inventory/ItemRarity.html) | Filters by whether an item has one of the specified item rarities | `rarity(common)` |
 | `material_contains` | `type_contains` | `string` | Filters for if an item's type contains one of the specified strings. | `type_contains(stone)` |
 | `material_ends_with` | `type_ends_with` | `string` | Filters for if an item's type ends with one of the specified strings. | `type_ends_with(e)` |
 | `material` | `type` | [`material`](https://jd.papermc.io/paper/26.1.2/org/bukkit/Material.html) | Filters for if an item's type matches one of the specified strings exactly. | `type(cobblestone, mossy_cobblestone)` |
 | `material_starts_with` | `type_starts_with` | `string` | Filters for if an item's type starts with one of the specified strings. | `type_starts_with(diamond, iron)` |
 | `potion_duration` | `duration` | `int`, `string` | Filters by a potion's listed duration in ticks. | `duration(>=3600)`, `duration(infinite, unlimited)`, `duration(3600)` |
 | `potion_effect` | `effect` | [`potion effect`](https://jd.papermc.io/paper/26.1.2/org/bukkit/potion/PotionEffectType.html) | Filters by a specified potion effect and amplifier constraint. | `effect("speed = 2", invisibility, instant_health>=1)` |
+| `source_type` | `source` | [`inventory type`](https://jd.papermc.io/paper/26.1.2/org/bukkit/event/inventory/InventoryType.html) | Filters by whether an item's source was one of the specified inventory types | `source(barrel)` |
 | `tag` | `tagged` | [`item tag`](https://minecraft.wiki/w/Item_tag_(Java_Edition)), [`block tag`](https://minecraft.wiki/w/Block_tag_(Java_Edition)) | Filters for whether an item has one of the specified tags. | `tag(wool)`, `tag(beds)` |
 | `thrower` | `thrown_by` | `username`, `uuid` | Filters for whether the thrower of an item was specified as an argument. | `thrower(Fruitloopins, 12BarBruise)`, `thrown_by(fed0ec4a-f1ad-4b97-9443-876391668b34)` |
