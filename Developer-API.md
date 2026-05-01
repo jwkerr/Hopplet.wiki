@@ -1,4 +1,5 @@
-
+Hopplet exposes a developer API that allows you to create custom functions for any of your players to use.
+***
 ## Creating a Custom Function
 You can create a function that filters items by any criteria you desire.
 
