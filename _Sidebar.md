@@ -11,4 +11,4 @@
 - [Designing a Storage System](https://github.com/jwkerr/Hopplet/wiki/Designing-a-Storage-System)
 ## API
 - [Adding Hopplet as a Dependency](https://github.com/jwkerr/Hopplet/wiki/Adding-Hopplet-as-a-Dependency)
-- [Developer API](https://github.com/jwkerr/Hopplet/wiki/Developer-API)
+- [Adding a Custom Function](https://github.com/jwkerr/Hopplet/wiki/Adding-a-Custom-Function)
