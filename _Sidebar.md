@@ -5,9 +5,9 @@
 ### Syntax
 - [Syntax](https://github.com/jwkerr/Hopplet/wiki/Syntax)
 - [Functions](https://github.com/jwkerr/Hopplet/wiki/Functions)
-### Using Filters
-- [Designing a Storage System](https://github.com/jwkerr/Hopplet/wiki/Designing-a-Storage-System)
 ### Filtering Behaviour
 - [An Item's Journey](https://github.com/jwkerr/Hopplet/wiki/An-Item's-Journey)
+### Using Filters
+- [Designing a Storage System](https://github.com/jwkerr/Hopplet/wiki/Designing-a-Storage-System)
 ## API
 - [Developer API](https://github.com/jwkerr/Hopplet/wiki/Developer-API)
