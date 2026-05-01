@@ -8,6 +8,6 @@
 ### Using Filters
 - [Designing a Storage System](https://github.com/jwkerr/Hopplet/wiki/Designing-a-Storage-System)
 ### Filtering Behaviour
-- [An Item's Path](https://github.com/jwkerr/Hopplet/wiki/An-Items-Path)
+- [An Item's Journey](https://github.com/jwkerr/Hopplet/wiki/An-Item's-Journey)
 ## API
 - [Developer API](https://github.com/jwkerr/Hopplet/wiki/Developer-API)
