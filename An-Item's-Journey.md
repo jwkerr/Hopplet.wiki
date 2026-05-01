@@ -19,6 +19,8 @@ This means that the "source" inventory (where the item came from) will have its 
 
 If one of these exists and it isn't the same as the hopper being acted upon already, the filter of that hopper will be compiled. If there is one, and that filter is found to be more "applicable", and that more applicable hopper has space remaining, the movement to the hopper with no name will be cancelled.
 
+By "applicable" it is meant that this other hopper is *specifically* looking for this kind of item.
+
 This is done for the purpose of meeting user expectations of how filters should act. For instance, if a player creates a chain of hoppers with filters below each, their filter for a specific item type, say `type(stone)`, would take stone, but the subsequent hopper in the chain would also take a stone from the stack each hopper tick.
 
 While that isn't necessarily incorrect behaviour for the unnamed hopper to take stone, it doesn't exactly meet a user's expectations of where an item should go. A filter being present is assumed to mean that the player intends for items to go there first.
