@@ -1,6 +1,6 @@
 This page outlines the steps an item goes through when entering a hopper in order.
 ***
-## The item enters the hopper.
+## The item tries to enter the hopper.
 Hopplet acts upon two primary Bukkit "events" to initiate filtering behaviour.
 
 `InventoryMoveItemEvent` is where filtering logic is initiated for items coming directly from another inventory, such as a hopper or barrel. `InventoryPickupItemEvent` is triggered when an item enters a hopper by being dropped or otherwise ending up on top of a hopper in the physical world.
