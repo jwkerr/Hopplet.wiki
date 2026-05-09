@@ -1,5 +1,6 @@
 | Name | Aliases | Argument Type(s) | Description | Example(s) |
 | - | - | - | - | - |
+| `amount` | `size` | `int` | Evaluates to true if an item stack's size matches all the specified amounts. | `amount(>32, <48)` |
 | `armor_trim_material` | `trim_material` | [`trim material`](https://jd.papermc.io/paper/26.1.2/org/bukkit/inventory/meta/trim/TrimMaterial.html) | Evaluates to true if an item's armor trim material matches one of the specified materials. | `trim_material(gold)` |
 | `armor_trim_pattern` | `trim_pattern` | [`trim pattern`](https://jd.papermc.io/paper/26.1.2/org/bukkit/inventory/meta/trim/TrimPattern.html) | Evaluates to true if an item's armor trim pattern matches one of the specified patterns. | `trim_pattern(silence)` |
 | `book_author` | `author` | `username` | Evaluates to true if a book's author matches one of the specified strings. | `author(Fruitloopins)` |
