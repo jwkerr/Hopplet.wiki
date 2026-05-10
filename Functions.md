@@ -16,7 +16,7 @@
 | `is_enchanted` | `enchanted` | | Evaluates to true if an item is enchanted. | `enchanted()` |
 | `is_fuel` | `fuel` | | Evaluates to true if an item is usable as fuel in a furnace. | `fuel()` |
 | `is_repairable` | `repairable` | | Evaluates to true if an item is repairable in an anvil. | `repairable()` |
-| `is_smeltalbe` | `smeltable` | | Evaluates to true if an item is smeltable in a furnace. | `smeltable()` |
+| `is_smeltable` | `smeltable` | | Evaluates to true if an item is smeltable in a furnace. | `smeltable()` |
 | `is_stackable` | `stackable`, `can_stack` | | Evaluates to true if an item's type is stackable. | `stackable()` |
 | `is_unbreakable` | `unbreakable` | | Evaluates to true if an item is unbreakable. | `unbreakable()` |
 | `material_contains` | `type_contains` | `string` | Evaluates to true if an item's material name contains all the specified strings. | `type_contains(stone)` |
