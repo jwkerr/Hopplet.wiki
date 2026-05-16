@@ -12,6 +12,7 @@
 | `durability` | `dur` | | `comparator`, `string` | Evaluates to true if an item matches all the specified damage amounts as a percentage. | `durability(max, undamaged)`, `durability(>=90)` |
 | `enchantment` | `ench`, `enchant` | | [`enchantment`](https://jd.papermc.io/paper/26.1.2/org/bukkit/enchantments/Enchantment.html) | Evaluates to true if an item has all the specified enchantments. | `ench("sharpness >= 4", fire_aspect)` |
 | `has_armor_trim` | `is_trimmed`, `trimmed` | | | Evaluates to true if an item has an armor trim applied. | `trimmed()` |
+| `is_damaged` | `damaged` | | | Evaluates to true if an item is damaged. | `damaged()` |
 | `is_edible` | `edible`, `is_food`, `food` | | | Evaluates to true if an item is edible. | `edible()` |
 | `is_enchanted` | `enchanted` | | | Evaluates to true if an item is enchanted. | `enchanted()` |
 | `is_fuel` | `fuel` | | | Evaluates to true if an item is usable as fuel in a furnace. | `fuel()` |
@@ -19,6 +20,7 @@
 | `is_smeltable` | `smeltable` | | | Evaluates to true if an item is smeltable in a furnace. | `smeltable()` |
 | `is_stackable` | `stackable`, `can_stack` | | | Evaluates to true if an item's type is stackable. | `stackable()` |
 | `is_unbreakable` | `unbreakable` | | | Evaluates to true if an item is unbreakable. | `unbreakable()` |
+| `map_id` | `map` | | | Evaluates to true if a map's ID matches all the specified comparators. | `map_id(>=5, <=15, 1337)` |
 | `material_contains` | `type_contains` | | `string` | Evaluates to true if an item's material name contains all the specified strings. | `type_contains(stone)` |
 | `material_ends_with` | `type_ends_with` | | `string` | Evaluates to true if an item's material name ends with one of the specified strings. | `type_ends_with(e)` |
 | `material` | `type` | | [`material`](https://jd.papermc.io/paper/26.1.2/org/bukkit/Material.html) | Evaluates to true if an item is of any specified material. | `type(cobblestone, mossy_cobblestone)` |
