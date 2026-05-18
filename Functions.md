@@ -12,6 +12,7 @@
 | `durability` | `dur` | | `comparator`, `string` | Evaluates to true if an item matches all the specified damage amounts as a percentage. | `durability(max, undamaged)`, `durability(>=90)` |
 | `enchantment` | `ench`, `enchant` | | [`enchantment`](https://jd.papermc.io/paper/26.1.2/org/bukkit/enchantments/Enchantment.html) | Evaluates to true if an item has all the specified enchantments. | `ench("sharpness >= 4", fire_aspect)` |
 | `has_armor_trim` | `is_trimmed`, `trimmed` | | | Evaluates to true if an item has an armor trim applied. | `trimmed()` |
+| `has_lore` | `lored` | | | Evaluates to true if an item has lore. | `lored()`
 | `is_damaged` | `damaged` | | | Evaluates to true if an item is damaged. | `damaged()` |
 | `is_edible` | `edible`, `is_food`, `food` | | | Evaluates to true if an item is edible. | `edible()` |
 | `is_enchanted` | `enchanted` | | | Evaluates to true if an item is enchanted. | `enchanted()` |
@@ -20,7 +21,11 @@
 | `is_smeltable` | `smeltable` | | | Evaluates to true if an item is smeltable in a furnace. | `smeltable()` |
 | `is_stackable` | `stackable`, `can_stack` | | | Evaluates to true if an item's type is stackable. | `stackable()` |
 | `is_unbreakable` | `unbreakable` | | | Evaluates to true if an item is unbreakable. | `unbreakable()` |
-| `map_id` | `map` | | | Evaluates to true if a map's ID matches all the specified comparators. | `map_id(>=5, <=15, 1337)` |
+| `lore_contains` | | | `string` | Evaluates to true if an item's lore contains all the specified strings. | `lore_contains("3 levels")` |
+| `lore_ends_with` | | | `string` | Evaluates to true if an item's lore ends with one of the specified strings. | `lore_ends_with("(33 experience)")` |
+| `lore` | | | `string` | Evaluates to true if an item's lore matches ones of the specified strings. | `lore("3 levels (33 experience)")` |
+| `lore_starts_with` | | | `string` | Evaluates to true if an item's lore starts with one of the specified strings. | `lore_starts_with("3 levels")` |
+| `map_id` | `map` | | `comparator` | Evaluates to true if a map's ID matches all the specified comparators. | `map_id(>=5, <=15, 1337)` |
 | `material_contains` | `type_contains` | | `string` | Evaluates to true if an item's material name contains all the specified strings. | `type_contains(stone)` |
 | `material_ends_with` | `type_ends_with` | | `string` | Evaluates to true if an item's material name ends with one of the specified strings. | `type_ends_with(e)` |
 | `material` | `type` | | [`material`](https://jd.papermc.io/paper/26.1.2/org/bukkit/Material.html) | Evaluates to true if an item is of any specified material. | `type(cobblestone, mossy_cobblestone)` |
@@ -35,5 +40,5 @@
 | `stored_experience` | `stored_exp`, `stored_xp`, `experience`, `exp`, `xp` | [`bottlet`](https://modrinth.com/plugin/bottlet) | `comparator` | Evaluates to true if an experience bottle's stored experience matches all the specified amounts. | `xp(>=1395)` |
 | `tag` | `tagged` | | [`item tag`](https://minecraft.wiki/w/Item_tag_(Java_Edition)), [`block tag`](https://minecraft.wiki/w/Block_tag_(Java_Edition)) | Evaluates to true if an item has one of the specified tags. | `tag(wool)`, `tag(beds)` |
 | `thrower` | `thrown_by` | | `username`, `uuid` | Evaluates to true if an item was thrown by one of the specified UUIDs or usernames. | `thrower(Fruitloopins, 12BarBruise)`, `thrown_by(fed0ec4a-f1ad-4b97-9443-876391668b34)` |
-| `thrower_nation` | `nation` | [`towny`](https://modrinth.com/plugin/towny) | `nation` | Evaluates to true if an item was thrown by a member of one of the specified nations. | `nation(Australia)` |
-| `thrower_town` | `town` | [`towny`](https://modrinth.com/plugin/towny) | `town` | Evaluates to true if an item was thrown by a member of one of the specified towns. | `town(Melbourne)` |
+| `thrower_towny_nation` | `thrower_nation`, `nation` | [`towny`](https://modrinth.com/plugin/towny) | `nation` | Evaluates to true if an item was thrown by a member of one of the specified nations. | `nation(Australia)` |
+| `thrower_towny_town` | `thrower_town`, `town` | [`towny`](https://modrinth.com/plugin/towny) | `town` | Evaluates to true if an item was thrown by a member of one of the specified towns. | `town(Melbourne)` |
