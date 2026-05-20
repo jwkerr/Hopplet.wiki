@@ -5,7 +5,7 @@ Hopplet acts upon two primary Bukkit "events" to initiate filtering behaviour.
 
 `InventoryMoveItemEvent` is where filtering logic is initiated for items coming directly from another inventory, such as a hopper or barrel. `InventoryPickupItemEvent` is triggered when an item enters a hopper by being dropped or otherwise ending up on top of a hopper in the physical world.
 
-In the `InventoryMoveItemEvent` if the config node `filter.transfer_next_applicable_item` is configured on the server, and the item in the first non-empty slot wasn't accepted by the filter, a search for the next applicable item will be made, where "applicable" means that the item is accepted by the filter. This item will be moved instead to prevent clogging.
+In the `InventoryMoveItemEvent` if the config node `filter.transfer_next_applicable_item` is configured on the server, and the item in the first non-empty slot wasn't accepted by the filter, a search for the next applicable item will be made. "Applicable" means that the item is accepted by the filter, this item will be moved instead to prevent clogging.
 
 ## The hopper's filter is compiled.
 The filter of the hopper is "compiled" based on the name of the hopper, this compiled filter is cached while the chunk it is part of is loaded. By default, if a hopper has been edited using the Hopplet dialog, and if the filter does not compile correctly, the hopper will not accept any items.
