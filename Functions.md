@@ -5,6 +5,7 @@
 | `armor_trim_pattern` | `trim_pattern` | | [`trim pattern`](https://jd.papermc.io/paper/26.1.2/org/bukkit/inventory/meta/trim/TrimPattern.html) | Evaluates to true if an item's armor trim pattern matches one of the specified patterns. | `trim_pattern(silence)` |
 | `book_author` | `author` | | `username` | Evaluates to true if a book's author matches one of the specified strings. | `author(Fruitloopins)` |
 | `book_generation` | `generation` | | [`generation`](https://jd.papermc.io/paper/26.1.2/org/bukkit/inventory/meta/BookMeta.Generation.html) | Evaluates to true if a book's generation matches one of the specified generations. | `generation(copy_of_copy)` |
+| `book_title` | `title` | | `string` | Evaluates to true if a book's title matches one of the specified titles. | `title("Special Book")` |
 | `display_name_contains` | `name_contains` | | `string` | Evaluates to true if an item's display name contains all the specified strings. | `name_contains(stone, moss)` |
 | `display_name_ends_with` | `name_ends_with` | | `string` | Evaluates to true if an item's display name ends with one of the specified strings. | `name_ends_with(map)` |
 | `display_name` | `name` | | `string` | Evaluates to true if an item's display name matches one of the specified strings. | `name("Super Secret Access Key")` |
@@ -40,5 +41,5 @@
 | `stored_experience` | `stored_exp`, `stored_xp`, `experience`, `exp`, `xp` | [`bottlet`](https://modrinth.com/plugin/bottlet) | `comparator` | Evaluates to true if an experience bottle's stored experience matches all the specified amounts. | `xp(>=1395)` |
 | `tag` | `tagged` | | [`item tag`](https://minecraft.wiki/w/Item_tag_(Java_Edition)), [`block tag`](https://minecraft.wiki/w/Block_tag_(Java_Edition)) | Evaluates to true if an item has one of the specified tags. | `tag(wool)`, `tag(beds)` |
 | `thrower` | `thrown_by` | | `username`, `uuid` | Evaluates to true if an item was thrown by one of the specified UUIDs or usernames. | `thrower(Fruitloopins, 12BarBruise)`, `thrown_by(fed0ec4a-f1ad-4b97-9443-876391668b34)` |
-| `thrower_towny_nation` | `thrower_nation`, `nation` | [`towny`](https://modrinth.com/plugin/towny) | `nation` | Evaluates to true if an item was thrown by a member of one of the specified nations. | `nation(Australia)` |
-| `thrower_towny_town` | `thrower_town`, `town` | [`towny`](https://modrinth.com/plugin/towny) | `town` | Evaluates to true if an item was thrown by a member of one of the specified towns. | `town(Melbourne)` |
+| `thrower_nation` | `thrower_nation`, `nation` | [`towny`](https://modrinth.com/plugin/towny) | `nation` | Evaluates to true if an item was thrown by a member of one of the specified nations. | `nation(Australia)` |
+| `thrower__town` | `thrower_town`, `town` | [`towny`](https://modrinth.com/plugin/towny) | `town` | Evaluates to true if an item was thrown by a member of one of the specified towns. | `town(Melbourne)` |
