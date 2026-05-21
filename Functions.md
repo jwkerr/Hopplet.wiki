@@ -13,7 +13,8 @@
 | `durability` | `dur` | | `comparator`, `string` | Evaluates to true if an item matches all the specified damage amounts as a percentage. | `durability(max, undamaged)`, `durability(>=90)` |
 | `enchantment` | `ench`, `enchant` | | [`enchantment`](https://jd.papermc.io/paper/26.1.2/org/bukkit/enchantments/Enchantment.html) | Evaluates to true if an item has all the specified enchantments. | `ench("sharpness >= 4", fire_aspect)` |
 | `has_armor_trim` | `is_trimmed`, `trimmed` | | | Evaluates to true if an item has an armor trim applied. | `trimmed()` |
-| `has_lore` | `lored` | | | Evaluates to true if an item has lore. | `lored()`
+| `has_lore` | `lored` | | | Evaluates to true if an item has lore. | `lored()` |
+| `is_compostable` | `compostable` | | | Evaluates to true if an item can be composted. | `compostable()` |
 | `is_damaged` | `damaged` | | | Evaluates to true if an item is damaged. | `damaged()` |
 | `is_edible` | `edible`, `is_food`, `food` | | | Evaluates to true if an item is edible. | `edible()` |
 | `is_enchanted` | `enchanted` | | | Evaluates to true if an item is enchanted. | `enchanted()` |
