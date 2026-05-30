@@ -34,6 +34,7 @@
 | `material_starts_with` | `type_starts_with` | | `string` | Evaluates to true if an item's material name starts with one of the specified strings. | `type_starts_with(diamond, iron)` |
 | `potion_duration` | `duration`, `pot_dur` | | `comparator`, `string` | Evaluates to true if a potion has all the specified durations in ticks. | `duration(>=3600)`, `duration(infinite, unlimited)`, `duration(3600)` |
 | `potion_effect` | `effect`, `pot_eff`, `eff` | | [`potion effect`](https://jd.papermc.io/paper/26.1.2/org/bukkit/potion/PotionEffectType.html) | Evaluates to true if an item has all the specified potion effects. | `effect("speed = 2", invisibility, instant_health>=1)` |
+| `potion_type` | `pot_type` | | `[potion type](https://jd.papermc.io/paper/26.1.2/org/bukkit/potion/PotionType.html)` | Evaluates to true if a potion's base type matches one of the specified potion types. | `pot_type(mundane)` |
 | `source_inventory_type` | `source_type`, `source` | | [`inventory type`](https://jd.papermc.io/paper/26.1.2/org/bukkit/event/inventory/InventoryType.html) | Evaluates to true if an item's source is of one of the specified types. | `source(barrel)` |
 | `rarity` | | | [`item rarity`](https://jd.papermc.io/paper/26.1.2/org/bukkit/inventory/ItemRarity.html) | Evaluates to true if an item matches one of the specified item rarities. | `rarity(common)` |
 | `skull_owner` | `head_owner` | | `username`, `uuid` | Evaluates to true if a head's owner matches one of the specified UUIDs or usernames. | `head_owner(Fruitloopins)` |
